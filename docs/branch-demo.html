@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Branch Publishing Demo - GitHub Pages</title>
+    <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+    <header>
+        <h1>📁 Branch Publishing Demo</h1>
+        <p>This page demonstrates publishing from the <code>/docs</code> folder</p>
+    </header>
+
+    <main>
+        <section class="demo-info">
+            <h2>You're viewing a branch-published page!</h2>
+            <p>This HTML file is located in the <code>/docs</code> folder and is being served by GitHub Pages using the <strong>"Deploy from a branch"</strong> method.</p>
+        </section>
+
+        <section class="how-it-works">
+            <h2>🔧 How Branch Publishing Works</h2>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Create Content</h3>
+                        <p>Place your HTML, CSS, and other assets in your chosen folder (like <code>/docs</code>)</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Configure GitHub</h3>
+                        <p>Set your repository's Pages source to deploy from your branch and folder</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Push Changes</h3>
+                        <p>GitHub automatically builds and deploys your site when you push changes</p>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Site Live!</h3>
+                        <p>Your site is available at <code>https://username.github.io/repository-name</code></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="file-structure">
+            <h2>📂 File Structure for This Demo</h2>
+            <div class="code-block">
+                <pre><code>ai-consultant-pages/
+├── docs/                    ← Publishing source folder
+│   ├── index.html          ← You would typically put your main page here
+│   ├── branch-demo.html    ← This current page
+│   └── assets/
+│       └── images/
+├── .github/
+│   └── workflows/
+│       └── pages.yml       ← GitHub Actions workflow (for comparison)
+├── index.html              ← Main demo page (root level)
+├── styles.css              ← Shared CSS
+└── README.md               ← Documentation</code></pre>
+            </div>
+        </section>
+
+        <section class="configuration-example">
+            <h2>⚙️ GitHub Pages Configuration</h2>
+            <p>To set up branch publishing like this demo:</p>
+            <ol>
+                <li>Go to your repository's <strong>Settings</strong> tab</li>
+                <li>Scroll down to <strong>Pages</strong> in the left sidebar</li>
+                <li>Under "Build and deployment":</li>
+                <ul>
+                    <li>Source: <strong>Deploy from a branch</strong></li>
+                    <li>Branch: <strong>main</strong> (or your preferred branch)</li>
+                    <li>Folder: <strong>/docs</strong> (or <strong>/</strong> for root)</li>
+                </ul>
+                <li>Click <strong>Save</strong></li>
+            </ol>
+        </section>
+
+        <section class="jekyll-info">
+            <h2>🎨 Jekyll Processing</h2>
+            <p>When using branch publishing, GitHub Pages automatically processes your site with Jekyll (unless you add a <code>.nojekyll</code> file).</p>
+            <div class="jekyll-features">
+                <h3>Jekyll features include:</h3>
+                <ul>
+                    <li>Markdown to HTML conversion</li>
+                    <li>Liquid templating</li>
+                    <li>Sass/SCSS compilation</li>
+                    <li>Layout and include support</li>
+                    <li>Automatic sitemap generation</li>
+                </ul>
+            </div>
+            <div class="disable-jekyll">
+                <h3>To disable Jekyll:</h3>
+                <p>Create a <code>.nojekyll</code> file in your publishing directory to serve static files directly.</p>
+            </div>
+        </section>
+
+        <section class="navigation">
+            <h2>🧭 Demo Navigation</h2>
+            <div class="nav-links">
+                <a href="../index.html" class="nav-button">← Back to Main Demo</a>
+                <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site#publishing-from-a-branch" class="nav-button" target="_blank">📖 Branch Publishing Docs</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>This page is served from the <code>/docs</code> folder using GitHub Pages branch publishing</p>
+    </footer>
+</body>
+</html>

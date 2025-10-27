@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Pages Demo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>🚀 GitHub Pages Publishing Demo</h1>
+        <p>A comprehensive demo showing different ways to publish with GitHub Pages</p>
+    </header>
+
+    <main>
+        <section class="intro">
+            <h2>Welcome to the GitHub Pages Demo!</h2>
+            <p>This repository demonstrates the two main ways to configure a publishing source for your GitHub Pages site:</p>
+            <ul>
+                <li><strong>Branch-based publishing</strong> - Deploy directly from a specific branch</li>
+                <li><strong>GitHub Actions workflow</strong> - Use custom workflows for more control</li>
+            </ul>
+        </section>
+
+        <section class="publishing-methods">
+            <h2>📚 Publishing Methods</h2>
+            
+            <div class="method-card">
+                <h3>1. Publishing from a Branch</h3>
+                <p>The simplest method - GitHub automatically publishes content when you push to a designated branch.</p>
+                <ul>
+                    <li>✅ Simple setup</li>
+                    <li>✅ Automatic deployment on push</li>
+                    <li>✅ Built-in Jekyll processing</li>
+                    <li>❌ Limited customization</li>
+                </ul>
+                <p><strong>Source options:</strong></p>
+                <ul>
+                    <li>Root directory (<code>/</code>) of main branch</li>
+                    <li><code>/docs</code> folder of any branch</li>
+                    <li>Any branch entirely</li>
+                </ul>
+                <a href="docs/branch-demo.html" class="demo-link">🔗 View Branch Publishing Demo</a>
+            </div>
+
+            <div class="method-card">
+                <h3>2. GitHub Actions Workflow</h3>
+                <p>More flexible approach using custom workflows for build and deployment.</p>
+                <ul>
+                    <li>✅ Full control over build process</li>
+                    <li>✅ Support for any static site generator</li>
+                    <li>✅ Custom deployment logic</li>
+                    <li>✅ Environment protection rules</li>
+                    <li>❌ More complex setup</li>
+                </ul>
+                <p><strong>Workflow steps:</strong></p>
+                <ol>
+                    <li>Trigger on push to default branch</li>
+                    <li>Checkout repository contents</li>
+                    <li>Build static site files (if needed)</li>
+                    <li>Upload files as artifact</li>
+                    <li>Deploy to GitHub Pages</li>
+                </ol>
+                <a href="#workflow-demo" class="demo-link">🔗 View Workflow Configuration</a>
+            </div>
+        </section>
+
+        <section class="setup-instructions" id="workflow-demo">
+            <h2>⚙️ Setup Instructions</h2>
+            
+            <div class="setup-card">
+                <h3>Method 1: Branch Publishing Setup</h3>
+                <ol>
+                    <li>Navigate to your repository on GitHub</li>
+                    <li>Go to <strong>Settings</strong> → <strong>Pages</strong></li>
+                    <li>Under "Build and deployment" → "Source", select <strong>"Deploy from a branch"</strong></li>
+                    <li>Choose your branch (e.g., <code>main</code>) and folder (e.g., <code>/docs</code>)</li>
+                    <li>Click <strong>Save</strong></li>
+                </ol>
+                <div class="code-block">
+                    <h4>Example file structure:</h4>
+                    <pre><code>your-repo/
+├── docs/
+│   ├── index.html
+│   └── assets/
+└── README.md</code></pre>
+                </div>
+            </div>
+
+            <div class="setup-card">
+                <h3>Method 2: GitHub Actions Setup</h3>
+                <ol>
+                    <li>Navigate to your repository on GitHub</li>
+                    <li>Go to <strong>Settings</strong> → <strong>Pages</strong></li>
+                    <li>Under "Build and deployment" → "Source", select <strong>"GitHub Actions"</strong></li>
+                    <li>Create a workflow file in <code>.github/workflows/</code></li>
+                    <li>Configure your build and deployment steps</li>
+                </ol>
+                <div class="code-block">
+                    <h4>Example workflow structure:</h4>
+                    <pre><code>your-repo/
+├── .github/
+│   └── workflows/
+│       └── pages.yml
+├── src/
+│   └── index.html
+└── package.json</code></pre>
+                </div>
+            </div>
+        </section>
+
+        <section class="best-practices">
+            <h2>💡 Best Practices</h2>
+            <div class="tips">
+                <div class="tip">
+                    <h4>🔒 Security</h4>
+                    <p>Remember that GitHub Pages sites are publicly accessible. Don't include sensitive data!</p>
+                </div>
+                <div class="tip">
+                    <h4>🏷️ Custom Domains</h4>
+                    <p>Use a <code>CNAME</code> file for custom domains, but configure the domain in repository settings.</p>
+                </div>
+                <div class="tip">
+                    <h4>📈 Performance</h4>
+                    <p>Optimize images and minimize CSS/JS for faster loading times.</p>
+                </div>
+                <div class="tip">
+                    <h4>🔧 Troubleshooting</h4>
+                    <p>Check the Actions tab for workflow runs and build errors.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            📖 Learn more: 
+            <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site" target="_blank">
+                GitHub Pages Documentation
+            </a>
+        </p>
+        <p>Created as a GitHub Pages publishing demo • <span id="current-year"></span></p>
+    </footer>
+
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
